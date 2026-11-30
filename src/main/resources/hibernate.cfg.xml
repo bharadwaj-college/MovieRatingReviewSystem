@@ -27,7 +27,6 @@
         <property name="hibernate.hikari.validationTimeout">5000</property>
         <property name="hibernate.hikari.idleTimeout">600000</property>
         <property name="hibernate.hikari.maxLifetime">1500000</property>
-        <property name="hibernate.hikari.keepaliveTime">120000</property>
 
         <!-- Hibernate Settings -->
         <property name="hibernate.dialect">
