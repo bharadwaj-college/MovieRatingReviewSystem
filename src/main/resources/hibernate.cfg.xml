@@ -15,6 +15,19 @@
         <property name="hibernate.connection.url">
             jdbc:mysql://moviereviewdb-vxyg11.db.enzonic.com:3306/main?sslMode=REQUIRED&amp;serverTimezone=UTC
         </property>
+        
+        <!-- HikariCP Connection Pool -->
+        <property name="hibernate.connection.provider_class">
+            org.hibernate.hikaricp.internal.HikariCPConnectionProvider
+        </property>
+
+        <property name="hibernate.hikari.minimumIdle">1</property>
+        <property name="hibernate.hikari.maximumPoolSize">5</property>
+        <property name="hibernate.hikari.connectionTimeout">30000</property>
+        <property name="hibernate.hikari.validationTimeout">5000</property>
+        <property name="hibernate.hikari.idleTimeout">600000</property>
+        <property name="hibernate.hikari.maxLifetime">1500000</property>
+        <property name="hibernate.hikari.keepaliveTime">120000</property>
 
         <!-- Hibernate Settings -->
         <property name="hibernate.dialect">
